@@ -1,0 +1,13 @@
+{
+  "params": 2460691,
+  "speed_ms": {
+    "preprocess": 0.5,
+    "inference": 64.75,
+    "loss": 0.0,
+    "postprocess": 0.53
+  },
+  "inference_fps": 15.44,
+  "end_to_end_fps": 15.2,
+  "map50": 0.9504,
+  "map50_95": 0.6834
+}
